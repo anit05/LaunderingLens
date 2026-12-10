@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Data files (large, downloaded separately; see docs/prerequisites.md)
+data/
+
+# .NET build output
+bin/
+obj/
+*.user
+.vs/
